@@ -1,0 +1,582 @@
+[
+  {
+    "name": "1 IRAQ TV",
+    "category": "رياضة",
+    "about": "تطبيق بث مباشر للقنوات العراقية والرياضية، خفيف ويشتغل على التلفزيون والتي في بوكس.",
+    "version": "6.0",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/1_iraq_tv.png",
+    "source": "https://pixeldrain.com/u/7vP5YbL5",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Cinemana 4K ( CBOX )",
+    "category": "عراقية",
+    "about": "نسخة سينمانا للتلفزيون بدقة 4K مع ترجمة بخلفية سوداء، أفلام ومسلسلات عربية وأجنبية عبر شبكة سينمانا.",
+    "version": "4.5.10",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/cinemana_leanback_4k.png",
+    "source": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/CinemanaLeanback_4K_black_sub.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Cinemana ( CBOX )",
+    "category": "عراقية",
+    "about": "تطبيق سينمانا الرسمي للتلفزيون (Leanback)، مكتبة ضخمة من الأفلام والمسلسلات والبث المباشر.",
+    "version": "4.5.9",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/cinemana.png",
+    "source": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/Cinemana_Leanback_v4.5.9.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "IRAQ BAN",
+    "category": "أدوات",
+    "about": "أداة عراقية لفتح وتشغيل المواقع والتطبيقات المحجوبة على التلفزيون.",
+    "version": "1.0",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/iraq_ban.png",
+    "source": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/IRAQ%20BAN.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Super IQ",
+    "category": "رياضة",
+    "about": "تطبيق Super IQ لمشاهدة القنوات الرياضية والمباريات مباشرة.",
+    "version": "1.0",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/superiq.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/superiqtv_v1.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "QiTV ( TCL )",
+    "category": "عراقية",
+    "about": "تطبيق QiTV الخاص بشاشات TCL، قنوات عراقية وعربية مباشرة. نسختين للتحميل حسب الجهاز.",
+    "version": "1.1.0:87",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/QiTV.png",
+    "source": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/qitv_1_1.1.0v78.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "CEE TV",
+    "category": "عراقية",
+    "about": "تطبيق CEE TV للتلفزيون، أفلام ومسلسلات وقنوات بث مباشر من شبكة عراقية.",
+    "version": "4.5.4",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/ceeapp.jpg",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/cee_leanback_last.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "VEO TV",
+    "category": "عراقية",
+    "about": "تطبيق VEO TV للتلفزيون، محتوى أفلام ومسلسلات وقنوات مباشرة.",
+    "version": "1.6.5",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/veo.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/veo_tv.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Cinema Box Android TV",
+    "category": "عراقية",
+    "about": "تطبيق Cinema Box للتلفزيون، مشاهدة الأفلام والمسلسلات من خدمة سينما بوكس.",
+    "version": "4.2.20",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/Cinema_Box_Android_TV_icon.png",
+    "source": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/Cinema%20Box%20Android%20TV_4.2.20_apks.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "SmartTube ( CBOX )",
+    "category": "أدوات",
+    "about": "SmartTube معدّل لأجهزة CBOX: يوتيوب للتلفزيون بدون إعلانات مع دعم 4K وتخطي الرعاة.",
+    "version": "14.20",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/STN_Beta_icon.png",
+    "source": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/smarttube_beta_610.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Almanasa Classic",
+    "category": "عراقية",
+    "about": "المنصة الكلاسيكية: الواجهة القديمة لتطبيق المنصة لمشاهدة المسلسلات والبرامج العراقية والعربية.",
+    "version": "3.0.1",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/almanasa.png",
+    "source": "https://iraqapps.github.io/tvapps/apps/Old-release-protected.3.0.1.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Almanasa New",
+    "category": "عراقية",
+    "about": "المنصة الجديدة: النسخة الأحدث من تطبيق المنصة بواجهة محدثة وأداء أسرع.",
+    "version": "3.0.1",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/almanasa_new.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/New-release-protected.3.0.1.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "افلامي - Aflaame",
+    "category": "عراقية",
+    "about": "افلامي TV: تطبيق أفلام ومسلسلات مترجمة بواجهة مخصصة للتلفزيون.",
+    "version": "2.3.4",
+    "icon": "https://iraqapps.github.io/tvapps/img/aflaametv.png",
+    "source": "https://iraqapps.github.io/tvapps/apps/aflaametv.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "TV Leanback",
+    "category": "عراقية",
+    "about": "TV Leanback: مشغل قنوات مباشرة بواجهة بسيطة تناسب الريموت.",
+    "version": "1.6.5",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/tvleanback.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/tv_leanback_1.6.5.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Vodu TV (For Old TV)",
+    "category": "عراقية",
+    "about": "تطبيق فودو (Vodu) للتلفزيونات القديمة، أفلام ومسلسلات وقنوات.",
+    "version": "1.0.34",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/vodu.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/vodu_old_tv.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Vodu TV (For New TV)",
+    "category": "عراقية",
+    "about": "تطبيق فودو (Vodu) للتلفزيونات الحديثة، نفس المحتوى بواجهة أحدث.",
+    "version": "2.0.00",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/vodu.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/vodu_new_tv.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "General TV Pro",
+    "category": "رياضة",
+    "about": "General TV Pro: قنوات رياضية وعامة مباشرة. يحتاج كود تفعيل.\n\n🔑 كود التفعيل: 000",
+    "version": "2.7",
+    "icon": "https://genral-tv.com/wp-content/uploads/2025/11/general-tv-pro.png",
+    "source": "https://genral-tv.com/wp-content/uploads/2026/02/GENRAL-TV-box.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "1001 TV",
+    "category": "عراقية",
+    "about": "1001 TV: تطبيق أفلام ومسلسلات وقنوات للتلفزيون.",
+    "version": "2.15.0",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/1001.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/1001.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Cinemana Plus",
+    "category": "عراقية",
+    "about": "سينمانا بلس: نسخة إضافية من سينمانا للتلفزيون بمزايا محسنة.",
+    "version": "0.0.3",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/cinemanaplus.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/cinemanaplustv.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Send File To TV (Arabic)",
+    "category": "أدوات",
+    "about": "إرسال الملفات للتلفزيون: انقل الصور والفيديوهات والتطبيقات من الموبايل للشاشة عبر الواي فاي (عربي).",
+    "version": "1.3.8",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/sendfiletotv.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/send_file_totv.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Drama Live",
+    "category": "رياضة",
+    "about": "Drama Live: قنوات ومباريات مباشرة. يحتاج كود تفعيل.\n\n🔑 كود التفعيل: 232425",
+    "version": "13.0.3",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/dramalive.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/dramalive.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "SmartTube",
+    "category": "أدوات",
+    "about": "SmartTube الرسمي: يوتيوب للتلفزيون بدون إعلانات، 4K وتخطي الإعلانات المدمجة.",
+    "version": "32.80",
+    "icon": "https://img.utdstc.com/icon/b9f/977/b9f977832d162f1a9e65e2df6fb6a1ae352121073563b43e1837f8fbcf79601b:200",
+    "source": "https://github.com/yuliskov/SmartTubeNext/releases/download/latest/smarttube_stable.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "انمي سلاير",
+    "category": "أفلام ومسلسلات",
+    "about": "أنمي سلاير: أكبر تطبيق عربي لمشاهدة الأنمي المترجم. يعمل مع مشغل ASD Player.",
+    "version": "1.5.5",
+    "icon": "https://i.ibb.co/q3QjgLkL/Icon-com-anslayer.jpg",
+    "source": "https://d.apkpure.net/b/APK/com.anslayer?version=latest",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "دراما سلاير",
+    "category": "أفلام ومسلسلات",
+    "about": "دراما سلاير: مسلسلات آسيوية (كورية وصينية وتركية) مترجمة للعربي. يعمل مع ASD Player.",
+    "version": "2.2.0",
+    "icon": "https://drama-slayer.net/wp-content/uploads/2022/10/drama-slayer-apk.png",
+    "source": "https://cdn.sptcdt.com/files/136999/136999-drslayerV2.2.0.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "الاسطورة TV",
+    "category": "أفلام ومسلسلات",
+    "about": "الأسطورة TV: بث المباريات والقنوات الرياضية مباشرة بجودات متعددة.",
+    "version": "7.0",
+    "icon": "https://alostoratv.com/uploads/ostora-tv-icon.webp",
+    "source": "https://www.ostora.tv/download/ostora_smart_4.9.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "DNS Changer",
+    "category": "أدوات",
+    "about": "DNS Changer: غيّر الـDNS للجهاز بضغطة لتسريع التصفح أو فتح المواقع المحجوبة.",
+    "version": "1.6.2",
+    "icon": "https://play-lh.googleusercontent.com/5FiQz1Pr_qnNDPyboaaHIZb46ceGd48dRiL980kmn7KHAPwnV3J0M1IyLUENvyrRQcE",
+    "source": "https://github.com/iraqapps/tvapps/raw/refs/heads/main/apps/com.aykutcevik.dnschanger_1.6.2_17.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Zerda Live TV",
+    "category": "رياضة",
+    "about": "Zerda Live: بث المباريات والقنوات الرياضية مباشرة.",
+    "version": "1.6",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSJk2XHpbeySB5GNULoIVPUGBxGo12SUdjg0QT18xo94QS8hHXZ9TXnM_XS&s=10",
+    "source": "https://download.zerdaliveapp.xyz/ZERDA_LIVE_1_2025.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "LOKLOK",
+    "category": "أفلام ومسلسلات",
+    "about": "LOKLOK: أفلام ومسلسلات آسيوية وعالمية بترجمات متعددة.",
+    "version": "3.29.0",
+    "icon": "https://www.divxland.org/wp-content/uploads/2025/05/loklok-dramasmovies-thumbnail.png",
+    "source": "https://static.netpop.app/loklok/android/Loklok_latest.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "البطل TV",
+    "category": "أفلام ومسلسلات",
+    "about": "البطل TV: قنوات رياضية ومباريات مباشرة، مع رابط تحميل احتياطي.",
+    "version": "2.9.4",
+    "icon": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhcdm1nbCwa96TWKIaBVqOx6EleT7JaND9pWo1PWm8zGKS8txTHYUoYlsOe9TFuLERSVi0oFntgF23NOAUipFmY8aX5xZOHrsgZy0EteWOz40Y9X7N_udjfmg45k1NFKwEjJByVUCYAeI2KWalVg4xudpx-Z5JSAFk-KLHlQMPWmcYkxI92lAABfqxLmRo/s500/logo-500.png",
+    "source": "https://cdn.jsdelivr.net/gh/Mouscripts/dl/Elbatal-TV.v2.9.4.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "مانجا سلاير",
+    "category": "أفلام ومسلسلات",
+    "about": "مانجا سلاير: اقرأ المانجا والمانهوا مترجمة للعربي.",
+    "version": "2.3.3",
+    "icon": "https://mangaslayers.com/favicon.ico",
+    "source": "https://github.com/abdlhay/Manga_slayer/releases/download/2.3.3/manga_slayer-universal_25.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "CloudStream",
+    "category": "أفلام ومسلسلات",
+    "about": "CloudStream: مشغل مفتوح المصدر للأفلام والمسلسلات والأنمي عبر الإضافات.",
+    "version": "4.6.0",
+    "icon": "https://static.wikitide.net/cloudstreamwiki/4/48/CloudStream_logo_-_favicon.png",
+    "source": "https://github.com/recloudstream/cloudstream/releases/download/v4.6.0/4.6.0.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "سيمو دراما",
+    "category": "أفلام ومسلسلات",
+    "about": "سيمو دراما: مسلسلات تركية وعربية وآسيوية مترجمة.",
+    "version": "1.0",
+    "icon": "https://simo-drama.org/wp-content/uploads/2025/04/simo-drama-2025.png",
+    "source": "https://cdapp.shop/appnew_v5_5/cd_app_v5_5_tv.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "اكشن TV",
+    "category": "أفلام ومسلسلات",
+    "about": "أكشن TV: قنوات ومباريات وأفلام مباشرة.",
+    "version": "3.8",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ8i69B7QE1NT6REgHC82PWktV8IoILLknF-yfF1seihw&s=10",
+    "source": "https://download.action-tv-app.com/atv.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Nova TV",
+    "category": "أفلام ومسلسلات",
+    "about": "Nova TV: أفلام ومسلسلات للتلفزيون والموبايل.",
+    "version": "2.5.0",
+    "icon": "https://hometeq.ca/wp-content/uploads/2020/07/com.nova_.tv.png",
+    "source": "https://www.novatvapk.com/nova.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "HDO Box TV",
+    "category": "أفلام ومسلسلات",
+    "about": "HDO Box: أفلام ومسلسلات بجودة HD، رابط للتلفزيون ورابط بديل.",
+    "version": "1.0.5",
+    "icon": "https://avatars.githubusercontent.com/u/194456872",
+    "source": "https://hdo.app/tv",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "HI TV",
+    "category": "أفلام ومسلسلات",
+    "about": "HiTV: مسلسلات آسيوية وأفلام مترجمة.",
+    "version": "3.12.1",
+    "icon": "https://i.pinimg.com/736x/17/08/59/170859008e812b90fd842ca227a39b99.jpg",
+    "source": "https://static.hitvpro.com/assets/HiTV.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "NETFLY",
+    "category": "أفلام ومسلسلات",
+    "about": "NETFLY: أفلام ومسلسلات بواجهة مخصصة للتلفزيون.",
+    "version": "3.0.6",
+    "icon": "https://pbs.twimg.com/profile_images/1824266428956151811/J_H2oO6L_200x200.jpg",
+    "source": "https://netflyapp.com/file/netfly_tv.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Open Browser Lite",
+    "category": "متصفحات",
+    "about": "Open Browser Lite: متصفح خفيف يناسب الريموت والأجهزة الضعيفة.",
+    "version": "3.5.8.1060",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/openbroserlite.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowserlite.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Open Browser",
+    "category": "متصفحات",
+    "about": "Open Browser: متصفح إنترنت كامل للتلفزيون بالتحكم بالريموت.",
+    "version": "2.2.1.1116",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/openbrowser.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/openbrowser.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Web Video Caster Receiver",
+    "category": "أدوات",
+    "about": "Web Video Caster Receiver: استقبل الفيديو من موبايلك وشغّله على التلفزيون.",
+    "version": "2.0.2",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/webcaster.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/webcasterreceiver.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Nebula Manager",
+    "category": "أدوات",
+    "about": "Nebula Manager: مدير تطبيقات وملفات للتلفزيون والتي في بوكس.",
+    "version": "1.5.0",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/nebula.png",
+    "source": "https://raw.githubusercontent.com/iraqapps/tvapps/refs/heads/main/apps/nebula.apk",
+    "apk": true,
+    "notes": ""
+  },
+  {
+    "name": "Shabakaty TV",
+    "category": "عراقية",
+    "about": "تطبيق شبكتي TV للبث المباشر والأفلام عبر شبكة شبكتي العراقية.",
+    "version": "1.6.5",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/shabakaty_tv.png",
+    "source": "https://www.mediafire.com/file/g282m4iueqsfuwk/shabakaty_tv.apk/file",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "Remo TV",
+    "category": "رياضة",
+    "about": "Remo TV: تطبيق قنوات رياضية ومباريات مباشرة. يحتاج كود تفعيل.\n\n🔑 كود التفعيل: 5050",
+    "version": "4.62",
+    "icon": "https://up6.cc/2025/10/176129503644591.png",
+    "source": "https://files.remotv.xyz/remo%20TV%20v4.62.apk",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "OTTO TV",
+    "category": "رياضة",
+    "about": "OTTO TV: قنوات رياضية وترفيهية مباشرة. يحتاج كود تفعيل.\n\n🔑 كود التفعيل: 2025 (في كل الخانات)",
+    "version": "",
+    "icon": "https://otto-tv.store/logo.png",
+    "source": "https://otto-tv.store/OTTOTV_1.11.6.apk",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "IPTV Smarters Pro",
+    "category": "IPTV",
+    "about": "IPTV Smarters Pro: مشغل IPTV رسمي، تضيف فيه اشتراكك (رابط M3U أو Xtream) وتشاهد القنوات.",
+    "version": "5.0",
+    "icon": "https://cdn6.aptoide.com/imgs/e/a/0/ea014d4b61d36715d08a1dc5408923a6_icon.png",
+    "source": "https://www.iptvsmarters.com/iptv-smarters-5.0.apk",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "Magis TV",
+    "category": "أفلام ومسلسلات",
+    "about": "Magis TV: قنوات وأفلام ومسلسلات بواجهة تناسب التلفزيون.",
+    "version": "5.0.2",
+    "icon": "https://i1.sndcdn.com/artworks-skfMVSj2CRLSM2Jr-paqkow-t240x240.jpg",
+    "source": "https://templat.xyz/magistv_version_5.0.2.apk",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "الاحمد - Elahmad",
+    "category": "رياضة",
+    "about": "الأحمد TV: مئات القنوات العربية والرياضية المباشرة. يحتاج كود تفعيل.\n\n🔑 كود التفعيل: 123123",
+    "version": "",
+    "icon": "https://elahmad-tv.com/elahmad-tv.png",
+    "source": "https://elahmad-tv.com/download/ElahmadTV.apk",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "GoTV",
+    "category": "أفلام ومسلسلات",
+    "about": "GoTV: أفلام ومسلسلات وقنوات مباشرة.",
+    "version": "1.3",
+    "icon": "https://go.hitv-app.com/wp-content/uploads/2025/04/images.jpg",
+    "source": "https://download1650.mediafire.com/n0wjxnhkkvdg_FRMh2u9MlF9v1LQkOI02FjiN-6aQVXRJAfXeIipIo8vHPIso4c7gLmxhQa4OPV5CcUGfMlllHQbp9S7TGR7SSaH9mBl6ZovUMi3bTPLJ8SrCy5PTDFyrPmBHM8rnOMsetdDKk0Fw6zJuPUDbyLJGcZjzxTGhSRGykg/cyl8cbq9t38w9ft/GoTV_1.3.apk",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "فشار",
+    "category": "أفلام ومسلسلات",
+    "about": "فشار: أفلام ومسلسلات أجنبية وعربية مترجمة.",
+    "version": "55",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQM-XMoeveda2ndPUMLc9MOSzm41yjr95x24fpVpXt9BA&s=10",
+    "source": "https://fushaar.app/app/FushaarV55.apk",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "ADS Player",
+    "category": "أدوات",
+    "about": "ASD Player: المشغل المطلوب لتطبيقات سلاير (أنمي ودراما سلاير).",
+    "version": "4.3.6",
+    "icon": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToWZKYe7vjFcHuawgpRZQVG6ZWp9VUA4HEZQ&usqp=CAU",
+    "source": "https://www.mediafire.com/file/ufjg3bah36l6chk/ASD_Player_4.3.6_%25282%2529.apk/file",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "Film Plus",
+    "category": "أفلام ومسلسلات",
+    "about": "Film Plus: أفلام ومسلسلات بجودة عالية مع دعم الترجمات.",
+    "version": "",
+    "icon": "https://filmplus.app/img/logo-dark.png",
+    "source": "https://filmplus.app/dl",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "Kodi TV",
+    "category": "IPTV",
+    "about": "Kodi: مركز وسائط مفتوح المصدر لتشغيل ملفاتك وقنوات IPTV والإضافات.",
+    "version": "",
+    "icon": "https://kodi.tv/images/kodi-logo-with-text.svg",
+    "source": "https://kodi.tv/download/android/",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "عالم الدراما",
+    "category": "أفلام ومسلسلات",
+    "about": "عالم الدراما: مسلسلات وأفلام مترجمة، رابطين للتحميل.",
+    "version": "",
+    "icon": "https://dramaworld.aflamilive.com/dist/images/dw.png",
+    "source": "https://t.co/ztyJxfGiwm",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "FlixVision",
+    "category": "أفلام ومسلسلات",
+    "about": "FlixVision: أفلام ومسلسلات وقنوات بواجهة حديثة.",
+    "version": "3.4.0",
+    "icon": "https://ugc.production.linktr.ee/f6d2a7a3-2b34-4efa-a914-0e28aba1c59b_app-logo-con-icon-1.png",
+    "source": "https://github.com/fvision8/fvreleases/releases/download/v3.4.0r/FlixVision_v3.4.0.apk",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "OnStream",
+    "category": "أفلام ومسلسلات",
+    "about": "OnStream: أفلام ومسلسلات مع ترجمات وتحميل.",
+    "version": "1.1.7",
+    "icon": "https://onstreamapks.app/wp-content/uploads/2024/12/appicon-onstrem.png",
+    "source": "https://onstreamapks.app/app/onstream-mobile-1.1.7.apk",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "Stremio",
+    "category": "أفلام ومسلسلات",
+    "about": "Stremio: مركز وسائط يجمع أفلامك ومسلسلاتك من الإضافات في مكان واحد.",
+    "version": "",
+    "icon": "https://www.stremio.com/website/stremio-logo-small.png",
+    "source": "https://www.stremio.com/downloads",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "Tea TV",
+    "category": "أفلام ومسلسلات",
+    "about": "Tea TV: أفلام ومسلسلات أجنبية مع ترجمات.",
+    "version": "11.0.8",
+    "icon": "https://www.teatv.vip/wp-content/uploads/2025/07/cropped-Teatv-icon.webp",
+    "source": "https://www.teatv.vip/teatv(teatv.vip)_v11.0.8.apk",
+    "apk": false,
+    "notes": ""
+  },
+  {
+    "name": "Apps Manager",
+    "category": "أدوات",
+    "about": "Apps Manager: إدارة التطبيقات المثبتة على التلفزيون، حذف ونسخ ومعلومات.",
+    "version": "",
+    "icon": "https://raw.githubusercontent.com/ibrata2/ibra-android/main/tv-logos/appsmanager.png",
+    "source": "https://www.mediafire.com/file/hnzfljfmomhb50a/appsmanager.apk/file",
+    "apk": false,
+    "notes": ""
+  }
+]
